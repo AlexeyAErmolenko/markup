@@ -17,7 +17,7 @@ body {
   /*max-width: 1440px;*/
   font-family: "Roboto", sans-serif;
   color: #434455;
-  background-color: #ffffff;
+  background-color: #ffffff; /*hw02*/
 }
 
 a {
@@ -33,21 +33,21 @@ ul {
 }
 
 button {
-  cursor: pointer; /*hw04*/
+  cursor: pointer; /*hw03*/
 }
 
 address {
-  font-style: normal;
+  font-style: normal; /*hw02*/
 }
 
 img {
-  display: block; /*hw04*/
+  display: block; /*hw03*/
 }
 
 .container {
   max-width: 1158px;
   margin: 0 auto;
-  padding: 0 15px; /*hw04*/
+  padding: 0 15px; /*hw03*/
 }
 
 /*
@@ -64,7 +64,7 @@ img {
   line-height: 1.17;
   letter-spacing: 0.03em;
   text-transform: uppercase;
-  color: #4d5ae5;
+  color: #4d5ae5; /*hw02*/
 }
 
 .title {
@@ -74,7 +74,7 @@ img {
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
-  text-transform: capitalize;
+  text-transform: capitalize; /*hw02*/
 
   margin-bottom: 72px;
 }
@@ -84,7 +84,7 @@ img {
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
-  color: #2e2f42;
+  color: #2e2f42; /*hw02*/
   margin-bottom: 8px;
 }
 
@@ -96,7 +96,7 @@ img {
 .body-text {
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.02em; /*hw02*/
 }
 
 .team .body-text,
@@ -107,7 +107,7 @@ img {
 .link {
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.02em; /*hw02*/
 
   padding: 24px 0;
 }
@@ -115,11 +115,11 @@ img {
 /*=============Header========*/
 
 .header {
-  border-bottom: 1px solid #e7e9fc; /*hw04*/
+  border-bottom: 1px solid #e7e9fc; /*hw03*/
 }
 
 .header-flex {
-  display: flex; /*hw04*/
+  display: flex; /*hw03*/
 
   padding: 0 15px;
   /*
@@ -128,73 +128,69 @@ img {
 }
 
 .header-nav {
-  display: flex; /*hw04*/
+  display: flex; /*hw03*/
 
   gap: 76px;
   flex-grow: 1;
 
-  align-items: center; /*hw04*/
+  align-items: center; /*hw03*/
 }
 
 .header-nav .logo {
-  margin-right: 76px; /*hw04*/
+  margin-right: 76px; /*hw03*/
 }
 
 .header-nav span {
-  color: #2e2f42;
+  color: #2e2f42; /*hw02*/
 }
 
 .header-nav-list {
   display: flex;
-  gap: 40px; /*hw04*/
+  gap: 40px; /*hw03*/
 }
 
 .header-nav-item {
-  padding: 24px 0; /*hw04*/
+  padding: 24px 0; /*hw03*/
 }
 
 .header-nav .link {
   font-weight: 500;
-  color: #2e2f42;
+  color: #2e2f42; /*hw02*/
 }
 
 .header-nav .link:hover,
 .header-nav .link:focus,
 .header-nav .link:active {
-  color: #404bbf;
+  color: #404bbf; /*hw02*/
 }
 
 .header-nav .link:active {
   text-decoration: underline;
 }
 
-.header-address {
-  font-style: normal;
-}
-
 .header-address-list {
   display: flex;
-  gap: 40px; /*hw04*/
+  gap: 40px; /*hw03*/
 }
 
 .header-adress-item {
 }
 
 .header-address .link {
-  color: #434455;
+  color: #434455; /*hw02*/
 }
 
 .header-address .link:hover,
 .header-address .link:focus {
-  color: #404bbf;
+  color: #404bbf; /*hw02*/
 }
 
 /*===========================*/
 /*===========Hero============*/
 
 .hero {
-  background-color: #2e2f42;
-  padding: 188px 0; /*hw04*/
+  background-color: #2e2f42; /*hw02*/
+  padding: 188px 0; /*hw03*/
 }
 
 .hero-title {
@@ -203,9 +199,9 @@ img {
   line-height: 1.07;
   text-align: center;
   letter-spacing: 0.02em;
-  color: #ffffff;
+  color: #ffffff; /*hw02*/
 
-  max-width: 496px; /*hw04*/
+  max-width: 496px; /*hw03*/
 
   padding-bottom: 48px;
 }
@@ -213,18 +209,17 @@ img {
 .hero-btn {
   display: block;
   min-width: 169px;
-  height: 56px; /*hw04*/
-
+  height: 56px; /*hw03*/
+  font-family: "Roboto", sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.04em;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   color: #ffffff;
-
-  background-color: #4d5ae5;
+  background-color: #4d5ae5; /*hw02*/
   border-radius: 4px;
-  border: none; /*hw04*/
+  border: none; /*hw03*/
 }
 
 .hero-btn:hover,
@@ -236,7 +231,7 @@ img {
 /*===========Feature=========*/
 
 .feature {
-  padding: 120px 0; /*hw04*/
+  padding: 120px 0; /*hw03*/
 }
 
 .visually-hidden {
@@ -254,15 +249,15 @@ img {
 
 .feature-list {
   display: flex;
-  gap: 24px; /*hw04*/
+  gap: 24px; /*hw03*/
 }
 
 .feature-item {
-  width: calc((100% - 3 * 24px) / 4); /*hw04*/
+  width: calc((100% - 3 * 24px) / 4); /*hw03*/
 }
 
 .feature .subtitle {
-  margin-bottom: 8px; /*hw04*/
+  margin-bottom: 8px; /*hw03*/
 }
 
 /*===========================*/
@@ -270,7 +265,7 @@ img {
 /*==============Team=========*/
 
 .team {
-  background-color: #f4f4fd;
+  background-color: #f4f4fd; /*hw02*/
 
   padding: 120px 0;
 }
@@ -293,7 +288,7 @@ img {
 
 .team .subtitle,
 .team .body-text {
-  text-align: center;
+  text-align: center; /*hw02*/
 }
 
 .peolple {
